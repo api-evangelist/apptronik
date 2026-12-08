@@ -99,11 +99,13 @@ Authentication, trust centre, and vulnerability disclosure.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://apptronik.com)
+- [Terms of service](https://apptronik.com/terms-of-use)
+- [Privacy policy](https://apptronik.com/privacy-policy)
 - [GitHub](https://github.com/apptronik)
 
 ## API Evangelist rating
 
-**Kin Score 6.9** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 6.9** — minimal · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
@@ -137,6 +139,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
 
 **Regulatory alignment 10.8** — AI & Biometrics
 
